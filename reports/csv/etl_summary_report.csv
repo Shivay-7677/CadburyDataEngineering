@@ -1,0 +1,10 @@
+metric,value
+batch_id,BATCH_20261227_192030
+started_at,2026-12-27 19:20:30
+total_extracted_records,1300
+total_valid_records,1187
+total_rejected_records,113
+data_acceptance_rate_pct,91.31
+data_rejection_rate_pct,8.69
+mysql_load_status,Success
+execution_time_seconds,4.32

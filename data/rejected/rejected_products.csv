@@ -1,0 +1,6 @@
+product_id,product_name,category,weight_grams,cost_price,selling_price,manufacturing_location,status,source_file,source_row_number,record_id,rejection_reason,rejected_at,batch_id
+P003,Perk,Wafer,30,10.00,20.00,Malanpur,Active,products.csv,47,P003,P02: Duplicate product ID,2026-12-27 19:20:31,BATCH_20261227_192030
+P047,,Chocolate,40,18.00,35.00,Pune,Active,products.csv,48,P047,P03: Product name is missing,2026-12-27 19:20:31,BATCH_20261227_192030
+P048,Dairy Milk Mini,Chocolate,20,-5.00,20.00,Baddi,Active,products.csv,49,P048,P05: Cost price must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+PROD49,Gems Family Pack,Confectionery,0,12.00,30.00,Sri City,Active,products.csv,50,PROD49,P01: Invalid product ID format (expected P001); P04: Weight must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+P050,Silk Special Pack,Chocolate,100,100.00,80.00,Pune,Unknown,products.csv,51,P050,P06: Selling price is lower than cost price; P07: Status must be Active or Inactive,2026-12-27 19:20:31,BATCH_20261227_192030

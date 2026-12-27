@@ -1,0 +1,133 @@
+inventory_id,product_id,product_name,category,warehouse_name,warehouse_city,opening_stock,received_stock,dispatched_stock,damaged_stock,available_stock,closing_stock,reorder_level,inventory_value,stock_status
+I001,P017,Dairy Milk Fruit & Nut 200g,Chocolate,Ahmedabad West Depot,Ahmedabad,572,745.0,95,13,1317.0,1209.0,300,175305.0,Available
+I002,P022,5 Star 10g,Chocolate,Bengaluru South Depot,Bengaluru,1220,362.0,65,6,1582.0,1511.0,250,7555.0,Available
+I003,P027,Perk 14g,Wafer,Mumbai Distribution Centre,Mumbai,622,705.0,756,17,1327.0,554.0,250,3324.0,Available
+I004,P023,5 Star 20g,Chocolate,Delhi Central Warehouse,Delhi,915,643.0,1013,10,1558.0,535.0,250,5350.0,Available
+I005,P005,Celebrations,Gift Pack,Bengaluru South Depot,Bengaluru,866,437.0,820,13,1303.0,470.0,250,70500.0,Available
+I006,P022,5 Star 10g,Chocolate,Bengaluru South Depot,Bengaluru,239,265.0,45,13,504.0,446.0,300,2230.0,Available
+I007,P041,Celebrations 450g,Gift Pack,Bengaluru South Depot,Bengaluru,683,475.0,565,15,1158.0,578.0,200,193630.0,Available
+I009,P029,Perk 60g,Wafer,Pune Storage Hub,Pune,879,211.0,684,5,1090.0,401.0,300,11228.0,Available
+I010,P039,Celebrations 150g,Gift Pack,Bengaluru South Depot,Bengaluru,917,234.0,752,7,1151.0,392.0,100,43120.0,Available
+I011,P020,Dairy Milk Roast Almond 140g,Chocolate,Kolkata East Warehouse,Kolkata,1187,536.0,617,6,1723.0,1100.0,250,106700.0,Available
+I012,P025,5 Star 80g,Chocolate,Kolkata East Warehouse,Kolkata,478,578.0,1051,5,1056.0,0.0,200,0.0,Out of Stock
+I013,P025,5 Star 80g,Chocolate,Pune Storage Hub,Pune,1255,228.0,1171,18,1483.0,294.0,200,14112.0,Available
+I014,P033,Bournville 120g,Dark Chocolate,Mumbai Distribution Centre,Mumbai,442,235.0,341,20,677.0,316.0,100,31600.0,Available
+I015,P040,Celebrations 300g,Gift Pack,Pune Storage Hub,Pune,683,499.0,707,5,1182.0,470.0,300,108100.0,Available
+I016,P035,Fuse 30g,Chocolate,Mumbai Distribution Centre,Mumbai,1416,575.0,468,3,1991.0,1520.0,300,27360.0,Available
+I017,P040,Celebrations 300g,Gift Pack,Chennai Coastal Depot,Chennai,200,125.0,306,3,325.0,16.0,200,3680.0,Low Stock
+I018,P030,Bournville 20g,Dark Chocolate,Bengaluru South Depot,Mumbai,1386,212.0,469,10,1598.0,1119.0,150,20142.0,Available
+I019,P014,Dairy Milk Fruit & Nut 35g,Chocolate,Ahmedabad West Depot,Ahmedabad,644,409.0,305,19,1053.0,729.0,300,19683.0,Available
+I020,P008,Dairy Milk 38g,Chocolate,Pune Storage Hub,Pune,838,407.0,350,14,1245.0,881.0,150,21144.0,Available
+I021,P030,Bournville 20g,Dark Chocolate,Chennai Coastal Depot,Chennai,205,791.0,415,1,996.0,580.0,150,10440.0,Available
+I023,P002,5 Star,Chocolate,Pune Storage Hub,Pune,661,618.0,294,2,1279.0,983.0,100,19660.0,Available
+I024,P021,Dairy Milk Roast Almond 180g,Chocolate,Chennai Coastal Depot,Chennai,829,258.0,346,13,1087.0,728.0,250,92456.0,Available
+I025,P007,Dairy Milk 22g,Chocolate,Pune Storage Hub,Pune,276,788.0,989,20,1064.0,55.0,100,660.0,Low Stock
+I026,P014,Dairy Milk Fruit & Nut 35g,Chocolate,Delhi Central Warehouse,Delhi,1092,26.0,575,17,1118.0,526.0,200,14202.0,Available
+I027,P015,Dairy Milk Fruit & Nut 80g,Chocolate,Mumbai Distribution Centre,Mumbai,1083,105.0,602,13,1188.0,573.0,300,33234.0,Available
+I028,P012,Dairy Milk Silk 125g,Chocolate,Delhi Central Warehouse,Delhi,1253,127.0,43,13,1380.0,1324.0,150,132400.0,Available
+I029,P041,Celebrations 450g,Gift Pack,Bengaluru South Depot,Bengaluru,1330,783.0,1328,18,2113.0,767.0,200,256945.0,Available
+I030,P023,5 Star 20g,Chocolate,Mumbai Distribution Centre,Mumbai,1028,407.0,158,7,1435.0,1270.0,200,12700.0,Available
+I031,P004,Bournville,Dark Chocolate,Bengaluru South Depot,Bengaluru,1062,478.0,828,14,1540.0,698.0,300,45370.0,Available
+I032,P019,Dairy Milk Roast Almond 82g,Chocolate,Kolkata East Warehouse,Kolkata,979,666.0,430,4,1645.0,1211.0,150,70238.0,Available
+I033,P034,Fuse 20g,Chocolate,Pune Storage Hub,Pune,390,517.0,460,9,907.0,438.0,150,4380.0,Available
+I034,P045,Gems 80g,Confectionery,Hyderabad Deccan Hub,Hyderabad,777,188.0,664,19,965.0,282.0,250,10716.0,Available
+I035,P003,Perk,Wafer,Mumbai Distribution Centre,Mumbai,473,103.0,226,2,576.0,348.0,250,3480.0,Available
+I037,P038,Celebrations 100g,Gift Pack,Mumbai Distribution Centre,Mumbai,1414,274.0,311,20,1688.0,1357.0,150,101775.0,Available
+I038,P027,Perk 14g,Wafer,Bengaluru South Depot,Bengaluru,536,302.0,290,3,838.0,545.0,150,3270.0,Available
+I039,P018,Dairy Milk Roast Almond 36g,Chocolate,Chennai Coastal Depot,Chennai,1489,717.0,459,7,2206.0,1740.0,200,48720.0,Available
+I040,P045,Gems 80g,Confectionery,Hyderabad Deccan Hub,Hyderabad,485,583.0,598,6,1068.0,464.0,200,17632.0,Available
+I042,P030,Bournville 20g,Dark Chocolate,Mumbai Distribution Centre,Mumbai,1067,543.0,1562,8,1610.0,40.0,250,720.0,Low Stock
+I043,P019,Dairy Milk Roast Almond 82g,Chocolate,Chennai Coastal Depot,Chennai,796,493.0,403,20,1289.0,866.0,300,50228.0,Available
+I044,P005,Celebrations,Gift Pack,Pune Storage Hub,Pune,984,666.0,354,15,1650.0,1281.0,250,192150.0,Available
+I045,P008,Dairy Milk 38g,Chocolate,Kolkata East Warehouse,Kolkata,603,186.0,220,0,789.0,569.0,250,13656.0,Available
+I046,P034,Fuse 20g,Chocolate,Hyderabad Deccan Hub,Hyderabad,301,288.0,431,15,589.0,143.0,100,1430.0,Available
+I047,P044,Gems 35g,Confectionery,Bengaluru South Depot,Bengaluru,841,671.0,1507,5,1512.0,0.0,300,0.0,Out of Stock
+I048,P009,Dairy Milk 100g,Chocolate,Bengaluru South Depot,Bengaluru,1305,485.0,989,8,1790.0,793.0,150,51545.0,Available
+I049,P021,Dairy Milk Roast Almond 180g,Chocolate,Kolkata East Warehouse,Kolkata,908,353.0,1238,19,1261.0,4.0,150,508.0,Low Stock
+I050,P017,Dairy Milk Fruit & Nut 200g,Chocolate,Bengaluru South Depot,Bengaluru,583,290.0,456,3,873.0,414.0,250,60030.0,Available
+I051,P024,5 Star 50g,Chocolate,Hyderabad Deccan Hub,Hyderabad,310,422.0,433,11,732.0,288.0,150,8640.0,Available
+I053,P027,Perk 14g,Wafer,Hyderabad Deccan Hub,Hyderabad,1484,793.0,312,3,2277.0,1962.0,250,11772.0,Available
+I054,P034,Fuse 20g,Chocolate,Ahmedabad West Depot,Ahmedabad,1011,508.0,1164,14,1519.0,341.0,250,3410.0,Available
+I055,P031,Bournville 40g,Dark Chocolate,Mumbai Distribution Centre,Mumbai,748,779.0,319,11,1527.0,1197.0,100,40698.0,Available
+I056,P008,Dairy Milk 38g,Chocolate,Ahmedabad West Depot,Ahmedabad,761,658.0,384,16,1419.0,1019.0,250,24456.0,Available
+I057,P001,Dairy Milk,Chocolate,Delhi Central Warehouse,Delhi,711,537.0,836,6,1248.0,406.0,250,12180.0,Available
+I059,P024,5 Star 50g,Chocolate,Pune Storage Hub,Pune,284,256.0,428,17,540.0,95.0,200,2850.0,Low Stock
+I060,P016,Dairy Milk Fruit & Nut 145g,Chocolate,Kolkata East Warehouse,Kolkata,226,590.0,280,14,816.0,522.0,300,52200.0,Available
+I061,P029,Perk 60g,Wafer,Delhi Central Warehouse,Delhi,490,781.0,1053,14,1271.0,204.0,200,5712.0,Available
+I062,P006,Dairy Milk 12g,Chocolate,Delhi Central Warehouse,Delhi,497,214.0,508,3,711.0,200.0,200,1200.0,Low Stock
+I063,P045,Gems 80g,Confectionery,Bengaluru South Depot,Bengaluru,205,775.0,694,20,980.0,266.0,100,10108.0,Available
+I064,P034,Fuse 20g,Chocolate,Bengaluru South Depot,Kolkata,673,482.0,308,2,1155.0,845.0,250,8450.0,Available
+I065,P045,Gems 80g,Confectionery,Hyderabad Deccan Hub,Hyderabad,1269,272.0,985,4,1541.0,552.0,150,20976.0,Available
+I067,P024,5 Star 50g,Chocolate,Mumbai Distribution Centre,Mumbai,753,556.0,438,3,1309.0,868.0,200,26040.0,Available
+I068,P030,Bournville 20g,Dark Chocolate,Mumbai Distribution Centre,Mumbai,910,505.0,1041,16,1415.0,358.0,100,6444.0,Available
+I069,P029,Perk 60g,Wafer,Mumbai Distribution Centre,Mumbai,1443,619.0,222,18,2062.0,1822.0,250,51016.0,Available
+I070,P040,Celebrations 300g,Gift Pack,Ahmedabad West Depot,Ahmedabad,860,587.0,166,7,1447.0,1274.0,200,293020.0,Available
+I072,P034,Fuse 20g,Chocolate,Kolkata East Warehouse,Kolkata,672,224.0,128,20,896.0,748.0,300,7480.0,Available
+I073,P031,Bournville 40g,Dark Chocolate,Mumbai Distribution Centre,Mumbai,1141,672.0,822,0,1813.0,991.0,300,33694.0,Available
+I074,P036,Fuse 45g,Chocolate,Bengaluru South Depot,Bengaluru,778,448.0,886,4,1226.0,336.0,250,8736.0,Available
+I075,P035,Fuse 30g,Chocolate,Hyderabad Deccan Hub,Hyderabad,813,276.0,691,4,1089.0,394.0,300,7092.0,Available
+I076,P011,Dairy Milk Silk 60g,Chocolate,Delhi Central Warehouse,Delhi,1412,698.0,97,20,2110.0,1993.0,250,109615.0,Available
+I077,P021,Dairy Milk Roast Almond 180g,Chocolate,Mumbai Distribution Centre,Mumbai,727,408.0,192,17,1135.0,926.0,150,117602.0,Available
+I078,P003,Perk,Wafer,Chennai Coastal Depot,Chennai,1207,190.0,336,14,1397.0,1047.0,250,10470.0,Available
+I079,P041,Celebrations 450g,Gift Pack,Delhi Central Warehouse,Delhi,1048,291.0,1092,3,1339.0,244.0,150,81740.0,Available
+I080,P039,Celebrations 150g,Gift Pack,Bengaluru South Depot,Bengaluru,365,191.0,550,3,556.0,3.0,100,330.0,Low Stock
+I081,P005,Celebrations,Gift Pack,Ahmedabad West Depot,Ahmedabad,593,488.0,978,12,1081.0,91.0,150,13650.0,Low Stock
+I082,P019,Dairy Milk Roast Almond 82g,Chocolate,Ahmedabad West Depot,Ahmedabad,959,325.0,815,14,1284.0,455.0,250,26390.0,Available
+I083,P011,Dairy Milk Silk 60g,Chocolate,Mumbai Distribution Centre,Mumbai,534,689.0,1218,5,1223.0,0.0,150,0.0,Out of Stock
+I084,P002,5 Star,Chocolate,Chennai Coastal Depot,Chennai,641,134.0,482,5,775.0,288.0,250,5760.0,Available
+I085,P044,Gems 35g,Confectionery,Kolkata East Warehouse,Kolkata,425,714.0,568,15,1139.0,556.0,300,9452.0,Available
+I086,P014,Dairy Milk Fruit & Nut 35g,Chocolate,Hyderabad Deccan Hub,Hyderabad,641,50.0,255,14,691.0,422.0,100,11394.0,Available
+I087,P012,Dairy Milk Silk 125g,Chocolate,Delhi Central Warehouse,Delhi,1376,237.0,495,8,1613.0,1110.0,100,111000.0,Available
+I089,P036,Fuse 45g,Chocolate,Mumbai Distribution Centre,Mumbai,553,321.0,421,19,874.0,434.0,300,11284.0,Available
+I090,P004,Bournville,Dark Chocolate,Chennai Coastal Depot,Chennai,1218,234.0,967,12,1452.0,473.0,100,30745.0,Available
+I091,P018,Dairy Milk Roast Almond 36g,Chocolate,Hyderabad Deccan Hub,Hyderabad,573,716.0,918,7,1289.0,364.0,200,10192.0,Available
+I092,P004,Bournville,Dark Chocolate,Pune Storage Hub,Pune,825,736.0,557,13,1561.0,991.0,100,64415.0,Available
+I093,P040,Celebrations 300g,Gift Pack,Delhi Central Warehouse,Delhi,771,42.0,501,6,813.0,306.0,250,70380.0,Available
+I094,P005,Celebrations,Gift Pack,Bengaluru South Depot,Bengaluru,1234,484.0,535,0,1718.0,1183.0,150,177450.0,Available
+I095,P040,Celebrations 300g,Gift Pack,Mumbai Distribution Centre,Unknown,250,116.0,67,9,366.0,290.0,250,66700.0,Available
+I096,P005,Celebrations,Gift Pack,Delhi Central Warehouse,Delhi,1229,38.0,961,13,1267.0,293.0,300,43950.0,Low Stock
+I097,P042,Gems 7g,Confectionery,Chennai Coastal Depot,Chennai,370,99.0,325,3,469.0,141.0,100,423.0,Available
+I098,P008,Dairy Milk 38g,Chocolate,Hyderabad Deccan Hub,Hyderabad,1232,785.0,1612,15,2017.0,390.0,300,9360.0,Available
+I099,P037,Fuse 75g,Chocolate,Hyderabad Deccan Hub,Hyderabad,985,529.0,580,5,1514.0,929.0,150,40876.0,Available
+I101,P021,Dairy Milk Roast Almond 180g,Chocolate,Chennai Coastal Depot,Chennai,256,577.0,111,1,833.0,721.0,300,91567.0,Available
+I102,P026,Perk 10g,Wafer,Pune Storage Hub,Pune,949,222.0,1078,16,1171.0,77.0,250,308.0,Low Stock
+I104,P012,Dairy Milk Silk 125g,Chocolate,Delhi Central Warehouse,Delhi,412,405.0,168,0,817.0,649.0,300,64900.0,Available
+I105,P003,Perk,Wafer,Kolkata East Warehouse,Kolkata,1079,614.0,915,1,1693.0,777.0,250,7770.0,Available
+I106,P028,Perk 25g,Wafer,Pune Storage Hub,Pune,1421,579.0,958,18,2000.0,1024.0,300,11264.0,Available
+I107,P045,Gems 80g,Confectionery,Bengaluru South Depot,Bengaluru,582,37.0,184,17,619.0,418.0,250,15884.0,Available
+I108,P023,5 Star 20g,Chocolate,Kolkata East Warehouse,Kolkata,1021,654.0,1143,9,1675.0,523.0,300,5230.0,Available
+I110,P006,Dairy Milk 12g,Chocolate,Delhi Central Warehouse,Delhi,1125,783.0,1174,0,1908.0,734.0,300,4404.0,Available
+I111,P003,Perk,Wafer,Delhi Central Warehouse,Delhi,913,729.0,63,20,1642.0,1559.0,200,15590.0,Available
+I112,P013,Dairy Milk Silk 150g,Chocolate,Delhi Central Warehouse,Delhi,357,750.0,1059,0,1107.0,48.0,100,5760.0,Low Stock
+I113,P028,Perk 25g,Wafer,Kolkata East Warehouse,Kolkata,764,15.0,69,3,779.0,707.0,250,7777.0,Available
+I114,P041,Celebrations 450g,Gift Pack,Ahmedabad West Depot,Ahmedabad,850,737.0,538,3,1587.0,1046.0,200,350410.0,Available
+I115,P006,Dairy Milk 12g,Chocolate,Delhi Central Warehouse,Delhi,1165,113.0,1226,5,1278.0,47.0,250,282.0,Low Stock
+I117,P027,Perk 14g,Wafer,Hyderabad Deccan Hub,Hyderabad,317,359.0,279,6,676.0,391.0,200,2346.0,Available
+I118,P030,Bournville 20g,Dark Chocolate,Pune Storage Hub,Pune,225,754.0,505,16,979.0,458.0,150,8244.0,Available
+I119,P006,Dairy Milk 12g,Chocolate,Hyderabad Deccan Hub,Hyderabad,1462,715.0,1354,7,2177.0,816.0,300,4896.0,Available
+I120,P003,Perk,Wafer,Hyderabad Deccan Hub,Hyderabad,255,300.0,232,3,555.0,320.0,300,3200.0,Available
+I121,P016,Dairy Milk Fruit & Nut 145g,Chocolate,Hyderabad Deccan Hub,Hyderabad,1384,624.0,2003,5,2008.0,0.0,250,0.0,Out of Stock
+I122,P024,5 Star 50g,Chocolate,Ahmedabad West Depot,Ahmedabad,282,340.0,134,14,622.0,474.0,300,14220.0,Available
+I123,P028,Perk 25g,Wafer,Hyderabad Deccan Hub,Hyderabad,1457,396.0,230,11,1853.0,1612.0,250,17732.0,Available
+I124,P038,Celebrations 100g,Gift Pack,Bengaluru South Depot,Bengaluru,922,193.0,582,6,1115.0,527.0,150,39525.0,Available
+I125,P001,Dairy Milk,Chocolate,Pune Storage Hub,Pune,1163,645.0,889,4,1808.0,915.0,150,27450.0,Available
+I126,P029,Perk 60g,Wafer,Ahmedabad West Depot,Ahmedabad,634,9.0,215,10,643.0,418.0,200,11704.0,Available
+I127,P032,Bournville 90g,Dark Chocolate,Ahmedabad West Depot,Ahmedabad,1322,712.0,1471,7,2034.0,556.0,250,41700.0,Available
+I128,P012,Dairy Milk Silk 125g,Chocolate,Chennai Coastal Depot,Chennai,1370,188.0,1460,9,1558.0,89.0,200,8900.0,Low Stock
+I129,P038,Celebrations 100g,Gift Pack,Chennai Coastal Depot,Chennai,942,653.0,1104,15,1595.0,476.0,150,35700.0,Available
+I131,P033,Bournville 120g,Dark Chocolate,Mumbai Distribution Centre,Mumbai,943,308.0,189,19,1251.0,1043.0,150,104300.0,Available
+I132,P043,Gems 16g,Confectionery,Mumbai Distribution Centre,Mumbai,1402,683.0,1234,0,2085.0,851.0,200,6808.0,Available
+I133,P007,Dairy Milk 22g,Chocolate,Mumbai Distribution Centre,Mumbai,391,190.0,106,9,581.0,466.0,250,5592.0,Available
+I134,P003,Perk,Wafer,Kolkata East Warehouse,Kolkata,366,244.0,244,20,610.0,346.0,200,3460.0,Available
+I136,P020,Dairy Milk Roast Almond 140g,Chocolate,Ahmedabad West Depot,Ahmedabad,585,519.0,207,0,1104.0,897.0,100,87009.0,Available
+I137,P038,Celebrations 100g,Gift Pack,Mumbai Distribution Centre,Mumbai,416,307.0,177,12,723.0,534.0,200,40050.0,Available
+I138,P033,Bournville 120g,Dark Chocolate,Kolkata East Warehouse,Kolkata,368,547.0,604,2,915.0,309.0,100,30900.0,Available
+I139,P041,Celebrations 450g,Gift Pack,Mumbai Distribution Centre,Mumbai,1151,75.0,163,9,1226.0,1054.0,300,353090.0,Available
+I140,P023,5 Star 20g,Chocolate,Delhi Central Warehouse,Delhi,1004,40.0,1039,5,1044.0,0.0,250,0.0,Out of Stock
+I141,P002,5 Star,Chocolate,Hyderabad Deccan Hub,Hyderabad,1433,789.0,1351,9,2222.0,862.0,100,17240.0,Available
+I142,P022,5 Star 10g,Chocolate,Ahmedabad West Depot,Ahmedabad,459,438.0,102,4,897.0,791.0,300,3955.0,Available
+I143,P026,Perk 10g,Wafer,Kolkata East Warehouse,Kolkata,282,210.0,256,20,492.0,216.0,300,864.0,Low Stock
+I144,P010,Dairy Milk Silk 55g,Chocolate,Delhi Central Warehouse,Delhi,227,727.0,67,8,954.0,879.0,100,43950.0,Available
+I145,P002,5 Star,Chocolate,Bengaluru South Depot,Bengaluru,1346,781.0,1512,19,2127.0,596.0,200,11920.0,Available
+I146,P012,Dairy Milk Silk 125g,Chocolate,Hyderabad Deccan Hub,Hyderabad,1489,148.0,1518,1,1637.0,118.0,300,11800.0,Low Stock
+I150,P042,Gems 7g,Confectionery,Mumbai Distribution Centre,Mumbai,1076,622.0,1049,3,1698.0,646.0,300,1938.0,Available

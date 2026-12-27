@@ -1,0 +1,11 @@
+retailer_id,retailer_name,retailer_type,city,state,region,contact_number,registration_date,status,source_file,source_row_number,record_id,rejection_reason,rejected_at,batch_id
+R091,,Supermarket,Delhi,Delhi,North,1200000091,2018-11-22,Active,retailers.csv,92,R091,R03: Retailer name is missing,2026-12-27 19:20:31,BATCH_20261227_192030
+R092,City Retail,Retailer,Mumbai,Maharashtra,West,12345,2023-03-17,Active,retailers.csv,93,R092,R04: Invalid contact number (must be 10 digits),2026-12-27 19:20:31,BATCH_20261227_192030
+R093,National Traders,Distributor,Pune,Maharashtra,Central,1200000093,2018-12-04,Active,retailers.csv,94,R093,"R05: Region must be North, South, East or West",2026-12-27 19:20:31,BATCH_20261227_192030
+R094,Smart Bazaar,Supermarket,Bengaluru,Karnataka,South,1200000094,2025-02-30,Active,retailers.csv,95,R094,R06: Invalid registration date,2026-12-27 19:20:31,BATCH_20261227_192030
+R095,Eastern Stores,Retailer,,West Bengal,East,1200000095,2023-10-21,Active,retailers.csv,96,R095,R07: City or state is missing,2026-12-27 19:20:31,BATCH_20261227_192030
+R096,Urban Distributors Noida 1,Supermarket,Noida,,North,1200000096,2018-02-05,Active,retailers.csv,97,R096,R07: City or state is missing,2026-12-27 19:20:31,BATCH_20261227_192030
+R097,Unity Retail Jaipur 1,Retailer,Jaipur,Rajasthan,North,INVALID,2018-06-03,Active,retailers.csv,98,R097,R04: Invalid contact number (must be 10 digits),2026-12-27 19:20:31,BATCH_20261227_192030
+RET098,Metro Retail Lucknow 1,Distributor,Lucknow,Uttar Pradesh,North,1200000098,2018-08-10,Active,retailers.csv,99,RET098,R01: Invalid retailer ID format (expected R001),2026-12-27 19:20:31,BATCH_20261227_192030
+R099,Lotus Supermarket Ahmedabad 1,Retailer,Ahmedabad,Gujarat,West,1200000099,,Active,retailers.csv,100,R099,R06: Invalid registration date,2026-12-27 19:20:31,BATCH_20261227_192030
+R001,Fresh Mart,Supermarket,Delhi,Delhi,North,1200000001,2018-11-22,Active,retailers.csv,101,R001,R02: Duplicate retailer ID,2026-12-27 19:20:31,BATCH_20261227_192030

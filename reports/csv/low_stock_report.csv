@@ -1,0 +1,21 @@
+product_id,product_name,warehouse_name,warehouse_city,closing_stock,reorder_level,stock_status,units_to_reorder
+P025,5 Star 80g,Kolkata East Warehouse,Kolkata,0.0,200,Out of Stock,200.0
+P044,Gems 35g,Bengaluru South Depot,Bengaluru,0.0,300,Out of Stock,300.0
+P016,Dairy Milk Fruit & Nut 145g,Hyderabad Deccan Hub,Hyderabad,0.0,250,Out of Stock,250.0
+P011,Dairy Milk Silk 60g,Mumbai Distribution Centre,Mumbai,0.0,150,Out of Stock,150.0
+P023,5 Star 20g,Delhi Central Warehouse,Delhi,0.0,250,Out of Stock,250.0
+P039,Celebrations 150g,Bengaluru South Depot,Bengaluru,3.0,100,Low Stock,97.0
+P021,Dairy Milk Roast Almond 180g,Kolkata East Warehouse,Kolkata,4.0,150,Low Stock,146.0
+P040,Celebrations 300g,Chennai Coastal Depot,Chennai,16.0,200,Low Stock,184.0
+P030,Bournville 20g,Mumbai Distribution Centre,Mumbai,40.0,250,Low Stock,210.0
+P006,Dairy Milk 12g,Delhi Central Warehouse,Delhi,47.0,250,Low Stock,203.0
+P013,Dairy Milk Silk 150g,Delhi Central Warehouse,Delhi,48.0,100,Low Stock,52.0
+P007,Dairy Milk 22g,Pune Storage Hub,Pune,55.0,100,Low Stock,45.0
+P026,Perk 10g,Pune Storage Hub,Pune,77.0,250,Low Stock,173.0
+P012,Dairy Milk Silk 125g,Chennai Coastal Depot,Chennai,89.0,200,Low Stock,111.0
+P005,Celebrations,Ahmedabad West Depot,Ahmedabad,91.0,150,Low Stock,59.0
+P024,5 Star 50g,Pune Storage Hub,Pune,95.0,200,Low Stock,105.0
+P012,Dairy Milk Silk 125g,Hyderabad Deccan Hub,Hyderabad,118.0,300,Low Stock,182.0
+P006,Dairy Milk 12g,Delhi Central Warehouse,Delhi,200.0,200,Low Stock,0.0
+P026,Perk 10g,Kolkata East Warehouse,Kolkata,216.0,300,Low Stock,84.0
+P005,Celebrations,Delhi Central Warehouse,Delhi,293.0,300,Low Stock,7.0

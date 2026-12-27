@@ -1,0 +1,151 @@
+sales_id,sales_date,retailer_id,retailer_name,city,product_name,net_amount,payment_mode
+S206,2026-02-09,R052,Central Distributors Hyderabad 3,Hyderabad,Celebrations 300g,128012.5,Cash
+S804,2026-04-13,R043,Lotus Grocers Pune 3,Pune,Celebrations 450g,101750.0,Card
+S015,2026-01-30,R060,Central Grocers Ranchi 3,Ranchi,Celebrations,93812.5,UPI
+S458,2026-01-23,R035,Unity Stores Patna 2,Patna,Dairy Milk Fruit & Nut 200g,91200.0,Cash
+S696,2026-06-23,R004,Smart Bazaar,Bengaluru,Celebrations 450g,89031.25,Cash
+S732,2026-05-23,R084,Green Supermarket Bengaluru 5,Bengaluru,Dairy Milk Silk 150g,62272.5,Credit
+S025,2026-05-13,R003,National Traders,Pune,Dairy Milk Roast Almond 180g,59718.75,UPI
+S376,2026-04-11,R022,Unity Mart Mumbai 2,Mumbai,Dairy Milk Roast Almond 140g,56100.0,Card
+S122,2026-05-04,R080,Sunrise Retail Ranchi 4,Ranchi,Bournville 120g,56000.0,Credit
+S437,2026-04-02,R075,Urban Retail Patna 4,Patna,Celebrations 150g,54337.5,UPI
+S888,2026-03-06,R042,Star Grocers Mumbai 3,Mumbai,Dairy Milk Silk 150g,54150.0,Card
+S600,2026-06-02,R046,Star Traders Noida 3,Noida,Dairy Milk Silk 150g,51300.0,UPI
+S670,2026-04-22,R052,Central Distributors Hyderabad 3,Hyderabad,Celebrations 300g,46550.0,Credit
+S288,2026-03-24,R061,Green Stores Delhi 4,Delhi,Dairy Milk Silk 125g,43200.0,Credit
+S046,2026-04-26,R026,Westend Supermarket Noida 2,Noida,Celebrations 150g,42840.0,Credit
+S641,2026-06-18,R025,Silver Traders Kolkata 2,Kolkata,Dairy Milk Silk 150g,40612.5,Credit
+S624,2026-04-11,R025,Silver Traders Kolkata 2,Kolkata,Dairy Milk Fruit & Nut 145g,39440.0,Card
+S613,2026-03-12,R059,Evergreen Stores Mysuru 3,Mysuru,Celebrations 150g,37485.0,Cash
+S342,2026-05-17,R047,Star Distributors Jaipur 3,Jaipur,Dairy Milk Fruit & Nut 80g,36575.0,Credit
+S035,2026-03-12,R002,City Retail,Mumbai,Dairy Milk Fruit & Nut 145g,36337.5,Cash
+S643,2026-06-24,R008,Metro Retail Lucknow 1,Lucknow,5 Star 80g,31600.0,Card
+S404,2026-02-03,R001,Fresh Mart,Delhi,Bournville 90g,30875.0,Credit
+S539,2026-05-30,R059,Evergreen Stores Mysuru 3,Mysuru,Dairy Milk Silk 60g,30352.5,UPI
+S405,2026-04-24,R065,Unity Retail Kolkata 4,Kolkata,Dairy Milk Fruit & Nut 200g,30000.0,Card
+S781,2026-06-13,R042,Star Grocers Mumbai 3,Mumbai,Bournville 90g,29750.0,Card
+S183,2026-01-05,R052,Central Distributors Hyderabad 3,Hyderabad,Dairy Milk Fruit & Nut 80g,26125.0,Credit
+S660,2026-06-06,R019,Silver Market Mysuru 1,Mysuru,Dairy Milk Roast Almond 180g,25725.0,UPI
+S189,2026-04-22,R009,Lotus Supermarket Ahmedabad 1,Ahmedabad,Dairy Milk Fruit & Nut 80g,24700.0,Credit
+S352,2026-05-31,R066,New Market Noida 4,Noida,Bournville,23000.0,UPI
+S033,2026-03-09,R053,Metro Retail Kochi 3,Kochi,Celebrations 150g,22500.0,Card
+S159,2026-01-19,R045,Unity Mart Kolkata 3,Kolkata,Celebrations,20250.0,Credit
+S472,2026-01-05,R072,Green Market Hyderabad 4,Hyderabad,Dairy Milk Fruit & Nut 145g,18360.0,Card
+S005,2026-05-08,R005,Eastern Stores,Kolkata,Celebrations,18000.0,UPI
+S283,2026-05-29,R019,Silver Market Mysuru 1,Mysuru,Dairy Milk Roast Almond 82g,17100.0,UPI
+S538,2026-03-25,R061,Green Stores Delhi 4,Delhi,Dairy Milk Roast Almond 140g,17077.5,Cash
+S823,2026-05-25,R023,Central Distributors Pune 2,Pune,Celebrations 100g,16625.0,Cash
+S181,2026-03-22,R072,Green Market Hyderabad 4,Hyderabad,Bournville 40g,16225.0,Cash
+S554,2026-01-26,R010,Classic Market Surat 1,Surat,Dairy Milk Fruit & Nut 80g,16209.38,Card
+S020,2026-04-10,R040,Golden Stores Ranchi 2,Ranchi,Bournville 40g,16121.88,UPI
+S057,2026-06-12,R080,Sunrise Retail Ranchi 4,Ranchi,Dairy Milk Roast Almond 82g,15300.0,Card
+S735,2026-03-31,R006,Urban Distributors Noida 1,Noida,Bournville 40g,14891.25,Credit
+S149,2026-05-18,R005,Eastern Stores,Kolkata,Dairy Milk Silk 60g,14250.0,Credit
+S750,2026-05-14,R074,Metro Distributors Bhubaneswar 4,Bhubaneswar,Dairy Milk 38g,14000.0,Credit
+S876,2026-03-07,R073,Sunrise Distributors Kochi 4,Kochi,Bournville 90g,13500.0,Credit
+S460,2026-01-26,R082,Urban Market Mumbai 5,Mumbai,Fuse 75g,13125.0,UPI
+S778,2026-06-23,R047,Star Distributors Jaipur 3,Jaipur,Fuse 75g,12468.75,Cash
+S208,2026-02-20,R065,Unity Retail Kolkata 4,Kolkata,Bournville 20g,12000.0,UPI
+S637,2026-01-12,R077,Green Grocers Chandigarh 4,Chandigarh,5 Star,11900.0,UPI
+S891,2026-02-23,R005,Eastern Stores,Kolkata,Dairy Milk Roast Almond 82g,11475.0,Credit
+S779,2026-05-23,R008,Metro Retail Lucknow 1,Lucknow,Dairy Milk Fruit & Nut 145g,11475.0,Card
+S062,2026-04-02,R060,Central Grocers Ranchi 3,Ranchi,Celebrations 300g,11025.0,Cash
+S758,2026-01-23,R046,Star Traders Noida 3,Noida,Dairy Milk 38g,11020.0,UPI
+S910,2026-03-28,R013,Sunrise Retail Kochi 1,Kochi,Bournville 40g,10450.0,Credit
+S435,2026-01-06,R078,Metro Retail Nagpur 4,Nagpur,5 Star 50g,10200.0,Card
+S807,2026-06-29,R025,Silver Traders Kolkata 2,Kolkata,Dairy Milk Roast Almond 36g,10125.0,Card
+S605,2026-05-19,R041,Urban Grocers Delhi 3,Delhi,Fuse 30g,9435.0,UPI
+S789,2026-06-26,R085,Lotus Retail Kolkata 5,Kolkata,5 Star 50g,9250.0,Credit
+S705,2026-06-05,R014,New Stores Bhubaneswar 1,Bhubaneswar,Bournville 20g,9150.0,Cash
+S030,2026-06-20,R065,Unity Retail Kolkata 4,Kolkata,Dairy Milk Fruit & Nut 200g,9120.0,Credit
+S492,2026-03-05,R072,Green Market Hyderabad 4,Hyderabad,Dairy Milk,8925.0,Card
+S100,2026-06-17,R053,Metro Retail Kochi 3,Kochi,Dairy Milk Silk 55g,8415.0,Card
+S785,2026-04-11,R038,New Distributors Nagpur 2,Nagpur,Fuse 45g,8325.0,UPI
+S261,2026-02-04,R083,Green Grocers Pune 5,Pune,Fuse 30g,8265.0,Cash
+S611,2026-01-26,R071,Lotus Supermarket Chennai 4,Chennai,Bournville 40g,8098.75,Credit
+S819,2026-01-02,R035,Unity Stores Patna 2,Patna,Dairy Milk 100g,8000.0,UPI
+S234,2026-06-14,R044,Star Traders Bengaluru 3,Bengaluru,Dairy Milk,7837.5,UPI
+S851,2026-01-23,R017,Classic Traders Chandigarh 1,Chandigarh,Fuse 30g,7743.75,Cash
+S877,2026-02-14,R026,Westend Supermarket Noida 2,Noida,Fuse 45g,7650.0,Credit
+S063,2026-05-22,R008,Metro Retail Lucknow 1,Lucknow,Bournville 90g,7500.0,UPI
+S663,2026-03-26,R047,Star Distributors Jaipur 3,Jaipur,Dairy Milk Fruit & Nut 35g,7458.75,Card
+S380,2026-05-07,R010,Classic Market Surat 1,Surat,5 Star 20g,6900.0,Credit
+S326,2026-06-30,R016,Prime Grocers Guwahati 1,Guwahati,Dairy Milk 22g,6840.0,Credit
+S906,2026-04-14,R081,Star Traders Delhi 5,Delhi,5 Star 80g,6800.0,UPI
+S636,2026-06-27,R032,Westend Grocers Hyderabad 2,Hyderabad,Bournville 20g,6750.0,Cash
+S834,2026-03-09,R020,Silver Distributors Ranchi 1,Ranchi,5 Star 20g,6600.0,Cash
+S298,2026-03-13,R007,Unity Retail Jaipur 1,Jaipur,Dairy Milk 22g,6500.0,Cash
+S667,2026-04-21,R070,Star Retail Surat 4,Surat,5 Star 20g,6500.0,UPI
+S321,2026-01-29,R063,Silver Supermarket Pune 4,Pune,Perk,6460.0,UPI
+S389,2026-02-23,R005,Eastern Stores,Kolkata,Perk,6390.0,Card
+S355,2026-03-12,R074,Metro Distributors Bhubaneswar 4,Bhubaneswar,Perk 25g,6160.0,UPI
+S065,2026-05-07,R025,Silver Traders Kolkata 2,Kolkata,Perk 25g,5760.0,Card
+S027,2026-02-07,R082,Urban Market Mumbai 5,Mumbai,Bournville 20g,5643.75,Credit
+S609,2026-01-06,R050,Golden Grocers Surat 3,Surat,Fuse 20g,5415.0,Cash
+S357,2026-03-01,R044,Star Traders Bengaluru 3,Bengaluru,5 Star 20g,5300.0,Credit
+S760,2026-03-09,R046,Star Traders Noida 3,Noida,Bournville 40g,5225.0,Cash
+S899,2026-04-15,R051,Galaxy Distributors Chennai 3,Chennai,Dairy Milk 22g,5200.0,UPI
+S212,2026-03-19,R036,Star Traders Guwahati 2,Guwahati,5 Star,5040.0,UPI
+S685,2026-06-04,R072,Green Market Hyderabad 4,Hyderabad,Fuse 20g,4900.0,Credit
+S001,2026-03-01,R001,Fresh Mart,Delhi,Dairy Milk,4750.0,UPI
+S395,2026-03-05,R069,Prime Distributors Ahmedabad 4,Ahmedabad,Dairy Milk Fruit & Nut 35g,4500.0,Credit
+S633,2026-06-21,R018,Golden Distributors Nagpur 1,Nagpur,Bournville 20g,3990.0,UPI
+S585,2026-02-20,R049,Galaxy Traders Ahmedabad 3,Ahmedabad,Dairy Milk Fruit & Nut 80g,3847.5,Cash
+S884,2026-03-14,R068,Urban Supermarket Lucknow 4,Lucknow,5 Star 50g,3825.0,UPI
+S562,2026-01-11,R063,Silver Supermarket Pune 4,Pune,Perk,3675.0,UPI
+S075,2026-03-25,R051,Galaxy Distributors Chennai 3,Chennai,Dairy Milk Fruit & Nut 80g,3610.0,UPI
+S370,2026-06-10,R028,Westend Supermarket Lucknow 2,Lucknow,Bournville 20g,3510.0,Cash
+S432,2026-05-23,R067,Unity Supermarket Jaipur 4,Jaipur,5 Star 10g,3450.0,Card
+S904,2026-02-15,R041,Urban Grocers Delhi 3,Delhi,Fuse 75g,3375.0,Credit
+S859,2026-03-16,R055,Unity Distributors Patna 3,Patna,Fuse 20g,3330.0,Cash
+S128,2026-02-01,R010,Classic Market Surat 1,Surat,Dairy Milk Silk 55g,3230.0,Credit
+S145,2026-06-22,R039,Metro Mart Mysuru 2,Mysuru,Perk 25g,3060.0,UPI
+S272,2026-05-02,R002,City Retail,Mumbai,5 Star 20g,2800.0,Cash
+S771,2026-04-18,R076,Silver Grocers Guwahati 4,Guwahati,Perk 60g,2700.0,Cash
+S510,2026-02-05,R005,Eastern Stores,Kolkata,Dairy Milk 12g,2668.75,Credit
+S237,2026-06-05,R008,Metro Retail Lucknow 1,Lucknow,5 Star 10g,2650.0,Credit
+S792,2026-04-28,R009,Lotus Supermarket Ahmedabad 1,Ahmedabad,Dairy Milk Roast Almond 36g,2632.5,UPI
+S844,2026-02-13,R001,Fresh Mart,Delhi,Dairy Milk 12g,2600.0,Cash
+S725,2026-05-08,R020,Silver Distributors Ranchi 1,Ranchi,Fuse 20g,2450.0,UPI
+S209,2026-05-17,R064,Classic Mart Bengaluru 4,Bengaluru,Dairy Milk Silk 125g,2400.0,UPI
+S737,2026-02-18,R038,New Distributors Nagpur 2,Nagpur,Dairy Milk 22g,2400.0,Credit
+S501,2026-02-14,R026,Westend Supermarket Noida 2,Noida,Dairy Milk Silk 150g,2280.0,Credit
+S714,2026-05-11,R034,Lotus Traders Bhubaneswar 2,Bhubaneswar,Perk 14g,2185.0,Card
+S874,2026-01-18,R022,Unity Mart Mumbai 2,Mumbai,Dairy Milk 22g,2160.0,Cash
+S187,2026-03-05,R084,Green Supermarket Bengaluru 5,Bengaluru,5 Star 20g,1870.0,Credit
+S179,2026-02-13,R042,Star Grocers Mumbai 3,Mumbai,Gems 7g,1825.0,Credit
+S523,2026-02-18,R067,Unity Supermarket Jaipur 4,Jaipur,5 Star 20g,1800.0,Card
+S429,2026-04-25,R072,Green Market Hyderabad 4,Hyderabad,Perk 10g,1686.25,Credit
+S668,2026-02-27,R063,Silver Supermarket Pune 4,Pune,Dairy Milk 12g,1620.0,Credit
+S836,2026-06-24,R060,Central Grocers Ranchi 3,Ranchi,Dairy Milk Roast Almond 36g,1620.0,Credit
+S495,2026-01-19,R027,Sunrise Grocers Jaipur 2,Jaipur,Dairy Milk 12g,1550.0,Credit
+S058,2026-04-13,R036,Star Traders Guwahati 2,Guwahati,Perk 10g,1472.5,Credit
+S629,2026-04-05,R021,Urban Supermarket Delhi 2,Delhi,Perk 14g,1400.0,Credit
+S105,2026-04-23,R042,Star Grocers Mumbai 3,Mumbai,Perk 10g,1275.0,Card
+S680,2026-05-24,R023,Central Distributors Pune 2,Pune,5 Star 50g,1250.0,Card
+S090,2026-03-04,R040,Golden Stores Ranchi 2,Ranchi,Perk 10g,1211.25,UPI
+S194,2026-05-28,R021,Urban Supermarket Delhi 2,Delhi,5 Star 10g,1200.0,Card
+S043,2026-01-31,R017,Classic Traders Chandigarh 1,Chandigarh,5 Star 10g,950.0,Card
+S333,2026-06-01,R046,Star Traders Noida 3,Noida,5 Star 10g,950.0,Card
+S267,2026-03-21,R037,Prime Grocers Chandigarh 2,Chandigarh,Dairy Milk Fruit & Nut 80g,950.0,Credit
+S231,2026-01-31,R018,Golden Distributors Nagpur 1,Nagpur,Perk 10g,913.75,Cash
+S675,2026-01-22,R023,Central Distributors Pune 2,Pune,Fuse 30g,750.0,Cash
+S254,2026-01-02,R062,Lotus Grocers Mumbai 4,Mumbai,Perk 25g,720.0,UPI
+S664,2026-03-21,R035,Unity Stores Patna 2,Patna,Dairy Milk 22g,700.0,UPI
+S087,2026-01-27,R034,Lotus Traders Bhubaneswar 2,Bhubaneswar,Dairy Milk 12g,700.0,Card
+S692,2026-02-19,R010,Classic Market Surat 1,Surat,Gems 7g,617.5,Cash
+S028,2026-03-13,R059,Evergreen Stores Mysuru 3,Mysuru,Bournville 90g,593.75,Card
+S723,2026-01-08,R081,Star Traders Delhi 5,Delhi,Fuse 30g,540.0,Card
+S013,2026-01-04,R025,Silver Traders Kolkata 2,Kolkata,Dairy Milk Silk 60g,475.0,Card
+S259,2026-02-01,R054,Metro Mart Bhubaneswar 3,Bhubaneswar,Perk,450.0,UPI
+S097,2026-03-09,R080,Sunrise Retail Ranchi 4,Ranchi,Dairy Milk,450.0,Card
+S782,2026-06-13,R023,Central Distributors Pune 2,Pune,Perk 10g,405.0,UPI
+S875,2026-04-27,R047,Star Distributors Jaipur 3,Jaipur,Dairy Milk Fruit & Nut 80g,403.75,Cash
+S195,2026-01-22,R015,Central Distributors Patna 1,Patna,Dairy Milk 22g,360.0,Cash
+S079,2026-05-07,R035,Unity Stores Patna 2,Patna,Fuse 75g,337.5,UPI
+S304,2026-06-16,R047,Star Distributors Jaipur 3,Jaipur,Perk 10g,180.0,Credit
+S218,2026-06-16,R068,Urban Supermarket Lucknow 4,Lucknow,Bournville 20g,135.0,Cash
+S423,2026-02-17,R005,Eastern Stores,Kolkata,Gems 7g,118.75,UPI
+S455,2026-03-03,R075,Urban Retail Patna 4,Patna,Gems 7g,75.0,Credit
+S563,2026-05-31,R047,Star Distributors Jaipur 3,Jaipur,5 Star 10g,45.0,Cash
+S720,2026-02-27,R032,Westend Grocers Hyderabad 2,Hyderabad,Fuse 30g,0.0,Cash

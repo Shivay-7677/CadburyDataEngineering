@@ -1,0 +1,81 @@
+sales_id,product_id,retailer_id,sales_date,quantity,unit_price,discount_percentage,payment_mode,payment_status,source_file,source_row_number,record_id,rejection_reason,rejected_at,batch_id
+S921,P999,R009,2026-06-09,40,45.00,5.00,UPI,Paid,sales.csv,922,S921,S02: Product ID does not exist in valid products,2026-12-27 19:20:31,BATCH_20261227_192030
+S922,P047,R009,2026-05-15,250,5.00,0.00,Cash,Paid,sales.csv,923,S922,S02: Product ID does not exist in valid products,2026-12-27 19:20:31,BATCH_20261227_192030
+S923,P048,R005, 2026-02-23 ,135,100.00,15.00,Credit,Pending,sales.csv,924,S923,S02: Product ID does not exist in valid products,2026-12-27 19:20:31,BATCH_20261227_192030
+S924,P050,R075,2026-04-02,345,180.00,12.50,UPI,Pending,sales.csv,925,S924,S02: Product ID does not exist in valid products,2026-12-27 19:20:31,BATCH_20261227_192030
+S925,P999,R061,2026-05-31,295,240.00,5.00,Credit,Paid,sales.csv,926,S925,S02: Product ID does not exist in valid products,2026-12-27 19:20:31,BATCH_20261227_192030
+S926,P047,R078,2026-05-13,375,350.00,10.00,Card,Paid,sales.csv,927,S926,S02: Product ID does not exist in valid products,2026-12-27 19:20:31,BATCH_20261227_192030
+S927,P048,R036,2026-01-08,150,45.00,0.00,Card,Paid,sales.csv,928,S927,S02: Product ID does not exist in valid products,2026-12-27 19:20:31,BATCH_20261227_192030
+S928,P050,R007,2026-03-13,325,20.00,0.00,Cash,Pending,sales.csv,929,S928,S02: Product ID does not exist in valid products,2026-12-27 19:20:31,BATCH_20261227_192030
+S929,P999,R078,2026-02-07,305,100.00,0.00,Card,Paid,sales.csv,930,S929,S02: Product ID does not exist in valid products,2026-12-27 19:20:31,BATCH_20261227_192030
+S930,P047,R022,2026-04-11,340,165.00,0.00,Card,Pending,sales.csv,931,S930,S02: Product ID does not exist in valid products,2026-12-27 19:20:31,BATCH_20261227_192030
+S931,P030,R999,2026-03-28,80,30.00,5.00,UPI,Paid,sales.csv,932,S931,S03: Retailer ID does not exist in valid retailers,2026-12-27 19:20:31,BATCH_20261227_192030
+S932,P030,R091,2026-06-10,130,30.00,10.00,Cash,Pending,sales.csv,933,S932,S03: Retailer ID does not exist in valid retailers,2026-12-27 19:20:31,BATCH_20261227_192030
+S933,P014,R092,2026-05-03,140,45.00,5.00,Card,Paid,sales.csv,934,S933,S03: Retailer ID does not exist in valid retailers,2026-12-27 19:20:31,BATCH_20261227_192030
+S934,P009,R096,2026-01-16,365,100.00,5.00,Cash,Paid,sales.csv,935,S934,S03: Retailer ID does not exist in valid retailers,2026-12-27 19:20:31,BATCH_20261227_192030
+S935,P039,R999,2026-04-02,345,180.00,12.50,UPI,Pending,sales.csv,936,S935,S03: Retailer ID does not exist in valid retailers,2026-12-27 19:20:31,BATCH_20261227_192030
+S936,P020,R091,2026-02-07,120,165.00,0.00,Cash,Paid,sales.csv,937,S936,S03: Retailer ID does not exist in valid retailers,2026-12-27 19:20:31,BATCH_20261227_192030
+S937,P020,R092,2026-02-07,120,165.00,0.00,Cash,Paid,sales.csv,938,S937,S03: Retailer ID does not exist in valid retailers,2026-12-27 19:20:31,BATCH_20261227_192030
+S938,P028,R096,2026-05-02,70,20.00,12.50,UPI,Paid,sales.csv,939,S938,S03: Retailer ID does not exist in valid retailers,2026-12-27 19:20:31,BATCH_20261227_192030
+S939,P014,R999,2026-03-17,330,45.00,0.00,Credit,Paid,sales.csv,940,S939,S03: Retailer ID does not exist in valid retailers,2026-12-27 19:20:31,BATCH_20261227_192030
+S940,P025,R091,2026-02-22,205,80.00,5.00,Credit,Paid,sales.csv,941,S940,S03: Retailer ID does not exist in valid retailers,2026-12-27 19:20:31,BATCH_20261227_192030
+S941,P015,R078,2026-04-17,-10,95.00,10.00,Cash,Paid,sales.csv,942,S941,S04: Quantity must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+S942,P030,R067,2026-05-19,0,30.00,15.00,Credit,Paid,sales.csv,943,S942,S04: Quantity must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+S943,P004,R021,2026-03-31,,100.00,15.00,Credit,Paid,sales.csv,944,S943,S04: Quantity must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+S944,P005,R074,2026-04-09,abc,250.00,5.00,UPI,Paid,sales.csv,945,S944,S04: Quantity must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+S945,P021,R059,2026-06-30,-10,210.00,0.00,Cash,Paid,sales.csv,946,S945,S04: Quantity must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+S946,P022,R068,2026-05-25,0,10.00,12.50,Card,Paid,sales.csv,947,S946,S04: Quantity must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+S947,P024,R078,2026-04-04,,50.00,10.00,UPI,Paid,sales.csv,948,S947,S04: Quantity must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+S948,P005,R029,2026-02-23,abc,250.00,0.00,Cash,Paid,sales.csv,949,S948,S04: Quantity must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+S949,P015,R040,2026-06-04,-10,95.00,10.00,Credit,Paid,sales.csv,950,S949,S04: Quantity must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+S950,P015,R073,2026-02-27,0,95.00,0.00,Card,Paid,sales.csv,951,S950,S04: Quantity must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+S951,P027,R011,2026-01-30,300,-25,5.00,Credit,Paid,sales.csv,952,S951,S05: Unit price must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+S952,P037,R013,2026-05-25,285,0,0.00,UPI,Paid,sales.csv,953,S952,S05: Unit price must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+S953,P016,R019,2026-05-25,185,,15.00,Cash,Paid,sales.csv,954,S953,S05: Unit price must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+S954, p020 , r047 ,2026-04-28,230,unknown,5.00, card , PAID ,sales.csv,955,S954,S05: Unit price must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+S955,P025,R015,2026-03-11,35,-25,0.00,Card,Paid,sales.csv,956,S955,S05: Unit price must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+S956,P031,R040,2026-04-10,335,0,12.50,UPI,Pending,sales.csv,957,S956,S05: Unit price must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+S957,P030,R061,2026-03-06,60,,10.00,Credit,Paid,sales.csv,958,S957,S05: Unit price must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+S958,P003,R063,2026-01-29,340,unknown,5.00,UPI,Pending,sales.csv,959,S958,S05: Unit price must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+S959,P016,R066,2026-05-04,75,-25,0.00,Credit,Paid,sales.csv,960,S959,S05: Unit price must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+S960,P008,R059,2026-01-30,75,0,10.00,Cash,Paid,sales.csv,961,S960,S05: Unit price must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+S961,P013,R084,2026-04-23,70,190.00,125,Credit,Paid,sales.csv,962,S961,S06: Discount must be between 0 and 100,2026-12-27 19:20:31,BATCH_20261227_192030
+S962,P021,R044,2026-01-11,45,210.00,-5,Card,Paid,sales.csv,963,S962,S06: Discount must be between 0 and 100,2026-12-27 19:20:31,BATCH_20261227_192030
+S963,P023,R002,2026-05-18,355,20.00,abc,UPI,Paid,sales.csv,964,S963,S06: Discount must be between 0 and 100,2026-12-27 19:20:31,BATCH_20261227_192030
+S964,P014,R042,2026-04-07,375,45.00,,Cash,Paid,sales.csv,965,S964,S06: Discount must be between 0 and 100,2026-12-27 19:20:31,BATCH_20261227_192030
+S965,P014,R066,2026-03-02,15,45.00,125,Card,Paid,sales.csv,966,S965,S06: Discount must be between 0 and 100,2026-12-27 19:20:31,BATCH_20261227_192030
+S966,P002,R064,2026-04-28,115,35.00,-5,UPI,Paid,sales.csv,967,S966,S06: Discount must be between 0 and 100,2026-12-27 19:20:31,BATCH_20261227_192030
+S967,P035,R030,2026-04-04,400,30.00,abc,Cash,Paid,sales.csv,968,S967,S06: Discount must be between 0 and 100,2026-12-27 19:20:31,BATCH_20261227_192030
+S968,P024,R023,2026-05-24,25,50.00,,Card,Pending,sales.csv,969,S968,S06: Discount must be between 0 and 100,2026-12-27 19:20:31,BATCH_20261227_192030
+S969,P027,R011,2025-02-30,300,10.00,5.00,Credit,Paid,sales.csv,970,S969,S07: Sales date is missing or invalid,2026-12-27 19:20:31,BATCH_20261227_192030
+S970,P014,R016,not-a-date,140,45.00,5.00,Cash,Paid,sales.csv,971,S970,S07: Sales date is missing or invalid,2026-12-27 19:20:31,BATCH_20261227_192030
+S971,P004,R021,,55,100.00,5.00,Cash,Paid,sales.csv,972,S971,S07: Sales date is missing or invalid,2026-12-27 19:20:31,BATCH_20261227_192030
+S972,P042,R064,2099-01-01,210,5.00,15.00,Card,Paid,sales.csv,973,S972,S08: Sales date is in the future,2026-12-27 19:20:31,BATCH_20261227_192030
+S973,P012,R022,2025-02-30,210,160.00,0.00,Cash,Paid,sales.csv,974,S973,S07: Sales date is missing or invalid,2026-12-27 19:20:31,BATCH_20261227_192030
+S974,P024,R049,not-a-date,75,50.00,10.00,Cash,Paid,sales.csv,975,S974,S07: Sales date is missing or invalid,2026-12-27 19:20:31,BATCH_20261227_192030
+S975,P028,R039,,170,20.00,10.00,UPI,Pending,sales.csv,976,S975,S07: Sales date is missing or invalid,2026-12-27 19:20:31,BATCH_20261227_192030
+S976,P025,R050,2099-01-01,230,80.00,10.00,Credit,Paid,sales.csv,977,S976,S08: Sales date is in the future,2026-12-27 19:20:31,BATCH_20261227_192030
+S977,P026,R055,2026-05-20,205,5.00,0.00,Cheque,Paid,sales.csv,978,S977,S09: Invalid payment mode,2026-12-27 19:20:31,BATCH_20261227_192030
+S978,P026,R025,2026-03-15,225,5.00,15.00,Crypto,Paid,sales.csv,979,S978,S09: Invalid payment mode,2026-12-27 19:20:31,BATCH_20261227_192030
+S979,P037,R041,2026-02-15,50,75.00,10.00,,Pending,sales.csv,980,S979,S09: Invalid payment mode,2026-12-27 19:20:31,BATCH_20261227_192030
+S980,P018,R058,2026-01-05,230,45.00,0.00,Wire,Paid,sales.csv,981,S980,S09: Invalid payment mode,2026-12-27 19:20:31,BATCH_20261227_192030
+S981,P005,R046,2026-04-01,135,250.00,5.00,Cheque,Paid,sales.csv,982,S981,S09: Invalid payment mode,2026-12-27 19:20:31,BATCH_20261227_192030
+S982,P026,R051,2026-05-24,360,5.00,5.00,Crypto,Paid,sales.csv,983,S982,S09: Invalid payment mode,2026-12-27 19:20:31,BATCH_20261227_192030
+S983,P010,R063, 2026-03-03 ,135,85.00,0.00,,Paid,sales.csv,984,S983,S09: Invalid payment mode,2026-12-27 19:20:31,BATCH_20261227_192030
+S984,P028,R016,2026-05-02,70,20.00,12.50,UPI,Failed,sales.csv,985,S984,S10: Payment status must be Paid or Pending,2026-12-27 19:20:31,BATCH_20261227_192030
+S985,P019,R057,2026-03-01,285,100.00,12.50,Credit,Cancelled,sales.csv,986,S985,S10: Payment status must be Paid or Pending,2026-12-27 19:20:31,BATCH_20261227_192030
+S986,P023,R070,2026-04-21,325,20.00,0.00,UPI,,sales.csv,987,S986,S10: Payment status must be Paid or Pending,2026-12-27 19:20:31,BATCH_20261227_192030
+S987,P024,R078,2026-01-06,255,50.00,20.00,Card,Unknown,sales.csv,988,S987,S10: Payment status must be Paid or Pending,2026-12-27 19:20:31,BATCH_20261227_192030
+S988,P025,R081,2026-01-18,195,80.00,10.00,Card,Failed,sales.csv,989,S988,S10: Payment status must be Paid or Pending,2026-12-27 19:20:31,BATCH_20261227_192030
+S989,P013,R084,2026-05-23,345,190.00,5.00,Credit,Cancelled,sales.csv,990,S989,S10: Payment status must be Paid or Pending,2026-12-27 19:20:31,BATCH_20261227_192030
+S990, p005 , r042 ,2026-06-17,5,250.00,0.00, card ,,sales.csv,991,S990,S10: Payment status must be Paid or Pending,2026-12-27 19:20:31,BATCH_20261227_192030
+S021,P018,R077,2026-05-26,240,45.00,20.00,Card,Paid,sales.csv,992,S021,S01: Duplicate or missing sales ID,2026-12-27 19:20:31,BATCH_20261227_192030
+S022,P001,R031,2026-02-01,290,50.00,10.00,Cash,Paid,sales.csv,993,S022,S01: Duplicate or missing sales ID,2026-12-27 19:20:31,BATCH_20261227_192030
+S023,P011,R022,2026-02-04,150,95.00,15.00,UPI,Paid,sales.csv,994,S023,S01: Duplicate or missing sales ID,2026-12-27 19:20:31,BATCH_20261227_192030
+S024,P007,R052,2026-05-29,30,20.00,0.00,Credit,Paid,sales.csv,995,S024,S01: Duplicate or missing sales ID,2026-12-27 19:20:31,BATCH_20261227_192030
+S025, p021 , r003 ,2026-05-13,325,210.00,12.50, upi , PENDING ,sales.csv,996,S025,S01: Duplicate or missing sales ID,2026-12-27 19:20:31,BATCH_20261227_192030
+S026,P008,R008,2026-02-13,170,40.00,10.00,Card,Paid,sales.csv,997,S026,S01: Duplicate or missing sales ID,2026-12-27 19:20:31,BATCH_20261227_192030
+S027,P030,R082,2026-02-07,215,30.00,12.50,Credit,Pending,sales.csv,998,S027,S01: Duplicate or missing sales ID,2026-12-27 19:20:31,BATCH_20261227_192030
+S028,P032,R059,2026-03-13,5,125.00,5.00,Card,Pending,sales.csv,999,S028,S01: Duplicate or missing sales ID,2026-12-27 19:20:31,BATCH_20261227_192030
+S029,P031,R056,2026-01-02,300,55.00,0.00,Cash,Paid,sales.csv,1000,S029,S01: Duplicate or missing sales ID,2026-12-27 19:20:31,BATCH_20261227_192030
+S030,P017,R065,2026-06-20,40,240.00,5.00,Credit,Pending,sales.csv,1001,S030,S01: Duplicate or missing sales ID,2026-12-27 19:20:31,BATCH_20261227_192030

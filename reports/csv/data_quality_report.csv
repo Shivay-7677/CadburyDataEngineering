@@ -1,0 +1,5 @@
+batch_id,dataset_name,extracted_records,valid_records,rejected_records,rejection_percentage,executed_at
+BATCH_20261227_192030,products,50,45,5,10.0,2026-12-27 19:20:31
+BATCH_20261227_192030,retailers,100,90,10,10.0,2026-12-27 19:20:31
+BATCH_20261227_192030,sales,1000,920,80,8.0,2026-12-27 19:20:31
+BATCH_20261227_192030,inventory,150,132,18,12.0,2026-12-27 19:20:31

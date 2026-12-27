@@ -1,0 +1,19 @@
+inventory_id,product_id,warehouse_name,warehouse_city,opening_stock,received_stock,dispatched_stock,damaged_stock,reorder_level,last_updated,source_file,source_row_number,record_id,rejection_reason,rejected_at,batch_id
+I008,P045,Pune Storage Hub,Pune,-120,396,92,14,300,2026-02-22,inventory.csv,9,I008,I03: Stock quantity is negative or missing,2026-12-27 19:20:31,BATCH_20261227_192030
+I022,P999,Ahmedabad West Depot,Ahmedabad,1320,51,66,10,250,2026-05-09,inventory.csv,23,I022,I02: Product ID does not exist in valid products,2026-12-27 19:20:31,BATCH_20261227_192030
+I036,P008,Kolkata East Warehouse,Kolkata,1266,193,233,-4,250,2026-01-15,inventory.csv,37,I036,I03: Stock quantity is negative or missing,2026-12-27 19:20:31,BATCH_20261227_192030
+I041,P040,,Hyderabad,1310,195,871,8,150,2026-01-21,inventory.csv,42,I041,I04: Warehouse name is missing,2026-12-27 19:20:31,BATCH_20261227_192030
+I052,P044,Hyderabad Deccan Hub,Hyderabad,707,127,162,10,200,2026-02-30,inventory.csv,53,I052,I06: Invalid last updated date,2026-12-27 19:20:31,BATCH_20261227_192030
+I058,P005,Kolkata East Warehouse,Kolkata,323,abc,166,7,200,2026-05-09,inventory.csv,59,I058,I03: Stock quantity is negative or missing; I07: Insufficient available stock (dispatched + damaged > available),2026-12-27 19:20:31,BATCH_20261227_192030
+I066,P029,Pune Storage Hub,Pune,764,422,622,5,0,2026-04-13,inventory.csv,67,I066,I05: Reorder level must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+I071,PX12,Hyderabad Deccan Hub,Hyderabad,255,521,337,1,250,2026-03-24,inventory.csv,72,I071,I02: Product ID does not exist in valid products,2026-12-27 19:20:31,BATCH_20261227_192030
+I088,P005,Chennai Coastal Depot,Chennai,311,572,352,10,100,2027-06-01,inventory.csv,89,I088,I06: Invalid last updated date,2026-12-27 19:20:31,BATCH_20261227_192030
+I100,P029,Pune Storage Hub,Pune,612,216,978,12,100,2026-06-01,inventory.csv,101,I100,I07: Insufficient available stock (dispatched + damaged > available),2026-12-27 19:20:31,BATCH_20261227_192030
+I103,,Kolkata East Warehouse,Kolkata,643,767,692,15,250,2026-06-21,inventory.csv,104,I103,I02: Product ID does not exist in valid products,2026-12-27 19:20:31,BATCH_20261227_192030
+I109,P006,Hyderabad Deccan Hub,Hyderabad,1196,94,134,11,200,,inventory.csv,110,I109,I06: Invalid last updated date,2026-12-27 19:20:31,BATCH_20261227_192030
+I116,P002,   ,Chennai,285,238,334,3,250,2026-04-25,inventory.csv,117,I116,I04: Warehouse name is missing,2026-12-27 19:20:31,BATCH_20261227_192030
+I130,P029,Delhi Central Warehouse,Delhi,365,623,988,40,100,2026-03-15,inventory.csv,131,I130,I07: Insufficient available stock (dispatched + damaged > available),2026-12-27 19:20:31,BATCH_20261227_192030
+I135,P032,,Mumbai,-50,117,1220,4,100,31/13/2026,inventory.csv,136,I135,I03: Stock quantity is negative or missing; I04: Warehouse name is missing; I06: Invalid last updated date; I07: Insufficient available stock (dispatched + damaged > available),2026-12-27 19:20:31,BATCH_20261227_192030
+I011,P020,Kolkata East Warehouse,Kolkata,1187,536,617,6,250,2026-01-10,inventory.csv,148,I011,I01: Duplicate or missing inventory ID,2026-12-27 19:20:31,BATCH_20261227_192030
+I031,P004,Bengaluru South Depot,Bengaluru,1062,478,828,14,300,2026-06-18,inventory.csv,149,I031,I01: Duplicate or missing inventory ID,2026-12-27 19:20:31,BATCH_20261227_192030
+I061,P029,Delhi Central Warehouse,Delhi,490,781,1053,14,200,2026-02-12,inventory.csv,150,I061,I01: Duplicate or missing inventory ID,2026-12-27 19:20:31,BATCH_20261227_192030

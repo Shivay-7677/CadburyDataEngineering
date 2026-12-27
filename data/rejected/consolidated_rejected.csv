@@ -1,0 +1,114 @@
+source_file,source_row_number,record_id,rejection_reason,rejected_at,batch_id
+products.csv,47,P003,P02: Duplicate product ID,2026-12-27 19:20:31,BATCH_20261227_192030
+products.csv,48,P047,P03: Product name is missing,2026-12-27 19:20:31,BATCH_20261227_192030
+products.csv,49,P048,P05: Cost price must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+products.csv,50,PROD49,P01: Invalid product ID format (expected P001); P04: Weight must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+products.csv,51,P050,P06: Selling price is lower than cost price; P07: Status must be Active or Inactive,2026-12-27 19:20:31,BATCH_20261227_192030
+retailers.csv,92,R091,R03: Retailer name is missing,2026-12-27 19:20:31,BATCH_20261227_192030
+retailers.csv,93,R092,R04: Invalid contact number (must be 10 digits),2026-12-27 19:20:31,BATCH_20261227_192030
+retailers.csv,94,R093,"R05: Region must be North, South, East or West",2026-12-27 19:20:31,BATCH_20261227_192030
+retailers.csv,95,R094,R06: Invalid registration date,2026-12-27 19:20:31,BATCH_20261227_192030
+retailers.csv,96,R095,R07: City or state is missing,2026-12-27 19:20:31,BATCH_20261227_192030
+retailers.csv,97,R096,R07: City or state is missing,2026-12-27 19:20:31,BATCH_20261227_192030
+retailers.csv,98,R097,R04: Invalid contact number (must be 10 digits),2026-12-27 19:20:31,BATCH_20261227_192030
+retailers.csv,99,RET098,R01: Invalid retailer ID format (expected R001),2026-12-27 19:20:31,BATCH_20261227_192030
+retailers.csv,100,R099,R06: Invalid registration date,2026-12-27 19:20:31,BATCH_20261227_192030
+retailers.csv,101,R001,R02: Duplicate retailer ID,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,922,S921,S02: Product ID does not exist in valid products,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,923,S922,S02: Product ID does not exist in valid products,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,924,S923,S02: Product ID does not exist in valid products,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,925,S924,S02: Product ID does not exist in valid products,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,926,S925,S02: Product ID does not exist in valid products,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,927,S926,S02: Product ID does not exist in valid products,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,928,S927,S02: Product ID does not exist in valid products,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,929,S928,S02: Product ID does not exist in valid products,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,930,S929,S02: Product ID does not exist in valid products,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,931,S930,S02: Product ID does not exist in valid products,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,932,S931,S03: Retailer ID does not exist in valid retailers,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,933,S932,S03: Retailer ID does not exist in valid retailers,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,934,S933,S03: Retailer ID does not exist in valid retailers,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,935,S934,S03: Retailer ID does not exist in valid retailers,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,936,S935,S03: Retailer ID does not exist in valid retailers,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,937,S936,S03: Retailer ID does not exist in valid retailers,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,938,S937,S03: Retailer ID does not exist in valid retailers,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,939,S938,S03: Retailer ID does not exist in valid retailers,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,940,S939,S03: Retailer ID does not exist in valid retailers,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,941,S940,S03: Retailer ID does not exist in valid retailers,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,942,S941,S04: Quantity must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,943,S942,S04: Quantity must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,944,S943,S04: Quantity must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,945,S944,S04: Quantity must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,946,S945,S04: Quantity must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,947,S946,S04: Quantity must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,948,S947,S04: Quantity must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,949,S948,S04: Quantity must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,950,S949,S04: Quantity must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,951,S950,S04: Quantity must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,952,S951,S05: Unit price must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,953,S952,S05: Unit price must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,954,S953,S05: Unit price must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,955,S954,S05: Unit price must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,956,S955,S05: Unit price must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,957,S956,S05: Unit price must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,958,S957,S05: Unit price must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,959,S958,S05: Unit price must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,960,S959,S05: Unit price must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,961,S960,S05: Unit price must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,962,S961,S06: Discount must be between 0 and 100,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,963,S962,S06: Discount must be between 0 and 100,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,964,S963,S06: Discount must be between 0 and 100,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,965,S964,S06: Discount must be between 0 and 100,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,966,S965,S06: Discount must be between 0 and 100,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,967,S966,S06: Discount must be between 0 and 100,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,968,S967,S06: Discount must be between 0 and 100,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,969,S968,S06: Discount must be between 0 and 100,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,970,S969,S07: Sales date is missing or invalid,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,971,S970,S07: Sales date is missing or invalid,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,972,S971,S07: Sales date is missing or invalid,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,973,S972,S08: Sales date is in the future,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,974,S973,S07: Sales date is missing or invalid,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,975,S974,S07: Sales date is missing or invalid,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,976,S975,S07: Sales date is missing or invalid,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,977,S976,S08: Sales date is in the future,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,978,S977,S09: Invalid payment mode,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,979,S978,S09: Invalid payment mode,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,980,S979,S09: Invalid payment mode,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,981,S980,S09: Invalid payment mode,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,982,S981,S09: Invalid payment mode,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,983,S982,S09: Invalid payment mode,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,984,S983,S09: Invalid payment mode,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,985,S984,S10: Payment status must be Paid or Pending,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,986,S985,S10: Payment status must be Paid or Pending,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,987,S986,S10: Payment status must be Paid or Pending,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,988,S987,S10: Payment status must be Paid or Pending,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,989,S988,S10: Payment status must be Paid or Pending,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,990,S989,S10: Payment status must be Paid or Pending,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,991,S990,S10: Payment status must be Paid or Pending,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,992,S021,S01: Duplicate or missing sales ID,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,993,S022,S01: Duplicate or missing sales ID,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,994,S023,S01: Duplicate or missing sales ID,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,995,S024,S01: Duplicate or missing sales ID,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,996,S025,S01: Duplicate or missing sales ID,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,997,S026,S01: Duplicate or missing sales ID,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,998,S027,S01: Duplicate or missing sales ID,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,999,S028,S01: Duplicate or missing sales ID,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,1000,S029,S01: Duplicate or missing sales ID,2026-12-27 19:20:31,BATCH_20261227_192030
+sales.csv,1001,S030,S01: Duplicate or missing sales ID,2026-12-27 19:20:31,BATCH_20261227_192030
+inventory.csv,9,I008,I03: Stock quantity is negative or missing,2026-12-27 19:20:31,BATCH_20261227_192030
+inventory.csv,23,I022,I02: Product ID does not exist in valid products,2026-12-27 19:20:31,BATCH_20261227_192030
+inventory.csv,37,I036,I03: Stock quantity is negative or missing,2026-12-27 19:20:31,BATCH_20261227_192030
+inventory.csv,42,I041,I04: Warehouse name is missing,2026-12-27 19:20:31,BATCH_20261227_192030
+inventory.csv,53,I052,I06: Invalid last updated date,2026-12-27 19:20:31,BATCH_20261227_192030
+inventory.csv,59,I058,I03: Stock quantity is negative or missing; I07: Insufficient available stock (dispatched + damaged > available),2026-12-27 19:20:31,BATCH_20261227_192030
+inventory.csv,67,I066,I05: Reorder level must be greater than zero,2026-12-27 19:20:31,BATCH_20261227_192030
+inventory.csv,72,I071,I02: Product ID does not exist in valid products,2026-12-27 19:20:31,BATCH_20261227_192030
+inventory.csv,89,I088,I06: Invalid last updated date,2026-12-27 19:20:31,BATCH_20261227_192030
+inventory.csv,101,I100,I07: Insufficient available stock (dispatched + damaged > available),2026-12-27 19:20:31,BATCH_20261227_192030
+inventory.csv,104,I103,I02: Product ID does not exist in valid products,2026-12-27 19:20:31,BATCH_20261227_192030
+inventory.csv,110,I109,I06: Invalid last updated date,2026-12-27 19:20:31,BATCH_20261227_192030
+inventory.csv,117,I116,I04: Warehouse name is missing,2026-12-27 19:20:31,BATCH_20261227_192030
+inventory.csv,131,I130,I07: Insufficient available stock (dispatched + damaged > available),2026-12-27 19:20:31,BATCH_20261227_192030
+inventory.csv,136,I135,I03: Stock quantity is negative or missing; I04: Warehouse name is missing; I06: Invalid last updated date; I07: Insufficient available stock (dispatched + damaged > available),2026-12-27 19:20:31,BATCH_20261227_192030
+inventory.csv,148,I011,I01: Duplicate or missing inventory ID,2026-12-27 19:20:31,BATCH_20261227_192030
+inventory.csv,149,I031,I01: Duplicate or missing inventory ID,2026-12-27 19:20:31,BATCH_20261227_192030
+inventory.csv,150,I061,I01: Duplicate or missing inventory ID,2026-12-27 19:20:31,BATCH_20261227_192030
